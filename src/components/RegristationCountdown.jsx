@@ -4,7 +4,7 @@ import CountUp from "./CountUp"; // Sesuaikan path dengan lokasi file CountUp.js
 
 // Isi ketika deadline sudah ditentukan.
 // Format: YYYY-MM-DDTHH:mm:ss+08:00
-const REGISTRATION_DEADLINE = "2026-12-02T23:59:59+08:00";
+const REGISTRATION_DEADLINE = "2026-12-07T23:59:59+08:00";
 
 const getTimeLeft = (deadline) => {
   if (!deadline) return null;
